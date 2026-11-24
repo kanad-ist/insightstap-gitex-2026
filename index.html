@@ -481,7 +481,7 @@ dialog::backdrop{background:rgba(11,26,16,.72);backdrop-filter:blur(6px)}
 .t-cd .booth-hl .when{background:var(--wash)}
 .t-cd .cd-note{margin-bottom:26px}
 /* ticker: AI development + enterprise software lead */
-.ticker .row:not(.rev) span{font-size:clamp(1.5rem,2.7vw,2.4rem);height:118px;letter-spacing:.1em;color:var(--teal)}
+.ticker .row:not(.rev) span{font-size:1.05rem;height:84px;letter-spacing:.14em;color:var(--teal)}
 .ticker .row:not(.rev) span:nth-child(odd){color:var(--ink)}
 .ticker .row.rev span{height:84px;font-size:1.05rem}
 /* products */
@@ -534,7 +534,6 @@ dialog::backdrop{background:rgba(11,26,16,.72);backdrop-filter:blur(6px)}
   .tgrid{grid-template-columns:1fr}
   .trio{grid-template-columns:1fr}
   .final .cta-row .btn{width:100%;justify-content:center}
-  .ticker .row:not(.rev) span{height:92px}
 }
 .intro-row{display:flex;align-items:center;gap:26px;margin:34px 0 4px 6px}
 .intro-row .lede.intro{margin-top:0}
@@ -879,7 +878,7 @@ onScroll(); addEventListener('scroll', onScroll, {passive:true});
 // Five distinct capabilities. AI development and enterprise software lead (larger top row).
 const topicRows = [["AI Development","Enterprise Software"],["SaaS &amp; Product Engineering","Digital Transformation","AI-Driven GTM"]];
 ['track','track2'].forEach((id,i)=>{
-  document.getElementById(id).innerHTML = [0,1,2,3].map(()=>topicRows[i].map(t=>`<span>${t}</span>`).join('')).join('');
+  document.getElementById(id).innerHTML = [0,1,2,3,4,5,6,7].map(()=>topicRows[i].map(t=>`<span>${t}</span>`).join('')).join('');
 });
 
 /* ---------- countdown ---------- */
