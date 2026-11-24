@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thank you | SDTC Digital at GITEX Global 2026</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#191D1B">
+<link rel="icon" href="assets/sdtc-icon.png">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<style>
+:root{
+  /* SDTC Digital design system, same tokens as the event page */
+  --cyan:#4ADE80; --cyan-light:#86EFAC; --teal:#137A36; --teal-darkest:#0F5C28;
+  --deep:#191D1B; --ink:#0B1220; --gold:#65A30D; --gold-tint:#BEF264;
+  --display:'DM Sans',system-ui,sans-serif;
+  --text:'DM Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+body{font-family:var(--text);font-size:16px;font-weight:400;color:rgba(255,255,255,.82);line-height:1.65;-webkit-font-smoothing:antialiased;
+  background:radial-gradient(760px 520px at 78% 28%,rgba(74,222,128,.20),transparent 62%),linear-gradient(165deg,#0F5C28,#13301f 55%,#191D1B);
+  min-height:100vh;display:flex;flex-direction:column;overflow-x:hidden;position:relative;isolation:isolate}
+.bars{position:absolute;right:-30px;bottom:0;height:70%;width:auto;opacity:.34;z-index:-1;pointer-events:none}
+.bars rect,.bars polygon{transform-box:fill-box;transform-origin:50% 100%;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) both}
+.bars rect:nth-of-type(2){animation-delay:.2s}
+.bars polygon{animation-delay:.4s}
+header{width:min(1240px,100% - 48px);margin:0 auto;padding:26px 0}
+header img{width:170px}
+main{flex:1;display:grid;place-items:center;padding:30px 24px 70px}
+.box{max-width:720px;text-align:center}
+.badge{position:relative;width:104px;height:104px;margin:0 auto 34px;border-radius:50%;background:var(--cyan);display:grid;place-items:center;
+  box-shadow:0 14px 34px -10px rgba(74,222,128,.65);animation:pop .7s cubic-bezier(.2,1.4,.4,1) both}
+.badge::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--cyan);animation:ring 2.8s 1s ease-out infinite}
+.badge svg{width:48px;height:48px;fill:none;stroke:var(--ink);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;animation:dash .6s .5s ease forwards}
+@keyframes pop{from{transform:scale(.4);opacity:0}}
+@keyframes dash{to{stroke-dashoffset:0}}
+@keyframes ring{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.7);opacity:0}}
+@keyframes grow{from{transform:scaleY(0);opacity:0}}
+h1{font-family:var(--display);font-weight:500;color:#fff;font-size:clamp(2.3rem,6vw,4rem);line-height:1.05;letter-spacing:-.025em}
+h1 em{font-style:normal;color:var(--gold-tint)}
+p.lead{margin:22px auto 0;max-width:54ch;font-size:1.1rem}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:34px 0 38px}
+.facts span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:9px 18px;font-size:.9rem;display:inline-flex;gap:9px;align-items:center;background:rgba(255,255,255,.05)}
+.facts span::before{content:"";width:8px;height:8px;background:var(--gold-tint);transform:rotate(45deg)}
+.row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.btn{display:inline-flex;align-items:center;gap:12px;font-family:var(--text);font-weight:500;font-size:.98rem;padding:16px 26px;border-radius:999px;line-height:1.2;transition:transform .25s,background .25s,color .25s,box-shadow .25s,border-color .25s}
+.btn .ic{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+.btn:hover .ic{transform:translateX(5px)}
+.btn-primary{position:relative;overflow:hidden;background:var(--cyan);color:var(--ink);box-shadow:0 10px 28px -8px rgba(74,222,128,.6)}
+.btn-primary:hover{background:var(--cyan-light);transform:translateY(-2px)}
+.btn-primary::after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.6),transparent);transform:skewX(-22deg);pointer-events:none}
+.btn-primary:hover::after{animation:shine .85s ease}
+@keyframes shine{to{left:130%}}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--ink);border-color:#fff}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:8px}
+footer{width:min(1240px,100% - 48px);margin:0 auto;border-top:1px solid rgba(255,255,255,.16);padding:26px 0;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:.84rem;color:rgba(255,255,255,.7)}
+footer img{width:170px}
+footer nav{display:flex;gap:26px;flex-wrap:wrap}
+footer a:hover{color:var(--cyan-light)}
+@media (max-width:600px){
+  .btn{width:100%;justify-content:center}
+  footer{justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important}.badge svg{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<svg class="bars" viewBox="0 0 300 420" aria-hidden="true">
+  <rect x="10" y="230" width="80" height="190" fill="#137A36"/><rect x="110" y="140" width="80" height="280" fill="#137A36"/>
+  <polygon points="210,420 210,110 190,110 250,20 310,110 290,110 290,420" fill="#4ADE80" opacity=".55"/>
+</svg>
+<header><a href="https://www.sdtcdigital.com" aria-label="SDTC Digital (sdtcdigital.com)"><img src="assets/sdtc-logo-light.svg" alt="SDTC Digital"></a></header>
+
+<main>
+  <div class="box">
+    <div class="badge"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></div>
+    <!-- PROVISIONAL COPY: the Thank You content doc linked in the content-plan comments was private,
+         so replace the text below with the approved wording. -->
+    <h1>Thank you. We&rsquo;ll see you at <em>GITEX.</em></h1>
+    <p class="lead">We&rsquo;ve received your details and our team will be in touch to arrange your 1:1 meeting with Swarnendu De.</p>
+    <div class="facts">
+      <span>8&ndash;11 December 2026</span>
+      <span>Booth H37-A10.13</span>
+      <span>Dubai Exhibition Centre, Expo City</span>
+    </div>
+    <div class="row">
+      <a class="btn btn-primary" href="index.html#products">Explore what we&rsquo;re showcasing <svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-ghost" href="index.html">Back to the event page</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <a href="https://www.sdtcdigital.com" aria-label="SDTC Digital (sdtcdigital.com)"><img src="assets/sdtc-logo-light.svg" alt="SDTC Digital"></a>
+  <nav>
+    <a href="https://www.sdtcdigital.com">sdtcdigital.com</a>
+    <a href="https://www.linkedin.com/company/sdtcdigital">LinkedIn</a>
+    <a href="https://www.youtube.com/c/SwarnenduDe">YouTube</a>
+  </nav>
+  <span>&copy; 2026 SDTC Digital</span>
+</footer>
+</body>
+</html>
